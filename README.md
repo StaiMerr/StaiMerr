@@ -1,51 +1,21 @@
-<h1 align="center">Hey, I'm StaiMerr 👋</h1>
+<a href="https://filidv.cz"><img src="banner.jpg" alt="Filip Dvořák, next to a 3D render of the red dashboard circuit board he designed for Kolben Racing" width="100%"></a>
 
-<p align="center">
-  <em>Developer | Builder | Problem Solver</em>
-</p>
+I'm an IT student from Czechia. I build full-stack web apps, design circuit boards, and host my own stuff.
 
-<p align="center">
-  <a href="https://github.com/StaiMerr">
-    <img src="https://komarev.com/ghpvc/?username=StaiMerr&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  </a>
-</p>
+### Things I've made
 
----
+**[KiCad on the Logitech Actions Ring](https://github.com/StaiMerr/KiCadLogiPlugin)** · C#<br>A plugin that puts KiCad's tools on the MX Master 4. The same button routes a track in the PCB editor and draws a wire in the schematic.
 
-### 🙋 About Me
+**[Findify](https://findify.cz)** · React, Node.js, PostgreSQL<br>Inventory for small Czech businesses. Stick a QR code on a box, scan it, know what's inside.
 
-- 🔭 Currently working on **TomorrowTack**
-- 🌱 Always learning new technologies and improving my craft
-- 💬 Ask me about anything — I'm happy to help
-- ⚡ Fun fact: I spend more time thinking about code than writing it
+**[Formula dashboard](https://filidv.cz/projekty/Dashboard/)** · PCB, CAN bus<br>The board in the picture. It sits in front of the driver and shows live data from the car. On Rev A I had the display connector backwards. Rev B fixed that.
 
----
+**[Kolben Racing](https://kolbenracing.ssps.cz)** · React, TypeScript<br>The website of our student team, which is building the first Czech electric formula for hill climbs.
 
-### 🛠️ Tech Stack
+### What I use
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,react,nodejs,git,github,vscode" />
-</p>
+TypeScript, React, Express, Prisma and PostgreSQL for the web. EasyEDA and KiCad for boards. Linux and Docker for everything I host.
 
----
+### Say hi
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=StaiMerr&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=StaiMerr&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=StaiMerr&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-### 📫 Get in Touch
-
-<p align="left">
-  <a href="https://github.com/StaiMerr">
-    <img src="https://img.shields.io/badge/GitHub-StaiMerr-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
+[filidv.cz](https://filidv.cz) · [Instagram](https://www.instagram.com/fili_dv/)
