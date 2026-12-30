@@ -1,4 +1,4 @@
-<a href="https://filidv.cz"><img src="banner.jpg" alt="Filip Dvořák, next to a 3D render of the red dashboard circuit board he designed for Kolben Racing" width="100%"></a>
+<a href="https://filidv.cz"><img src="banner.jpg" alt="Filip Dvořák, next to a 3D render of the TSAL circuit board he designed for the Kolben Racing electric formula" width="100%"></a>
 
 I'm an IT student from Czechia. I build full-stack web apps, design circuit boards, and host my own stuff.
 
@@ -8,7 +8,7 @@ I'm an IT student from Czechia. I build full-stack web apps, design circuit boar
 
 **[Findify](https://findify.cz)** · React, Node.js, PostgreSQL<br>Inventory for small Czech businesses. Stick a QR code on a box, scan it, know what's inside.
 
-**[Formula dashboard](https://filidv.cz/projekty/Dashboard/)** · PCB, CAN bus<br>The board in the picture. It sits in front of the driver and shows live data from the car. On Rev A I had the display connector backwards. Rev B fixed that.
+**TSAL unit** · PCB, KiCad<br>The board in the picture, for our electric formula. It senses high voltage and drives the warning light: green when the car is safe, flashing red when it's live. No microcontroller, only logic chips.
 
 **[Kolben Racing](https://kolbenracing.ssps.cz)** · React, TypeScript<br>The website of our student team, which is building the first Czech electric formula for hill climbs.
 
